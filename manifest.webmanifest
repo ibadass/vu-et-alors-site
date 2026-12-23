@@ -1,7 +1,7 @@
 {
   "name": "Vu, et alors ?",
   "short_name": "Vu, et alors",
-  "description": "Un petit espace pour déposer les grands et les petits tracas.",
+  "description": "Raconte tes tracas : vas-y, on t’écoute à moitié.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

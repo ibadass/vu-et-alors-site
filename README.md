@@ -1,6 +1,6 @@
 # Vu, et alors ?
 
-Une petite application web mobile pour déposer ses tracas et recevoir une réponse délicatement détachée.
+Une petite application web mobile pour vider ses tracas et recevoir une réponse gentiment détachée : « raconte, vas-y, mais on s’en fout ».
 
 ## Lancer l'application
 
@@ -18,6 +18,6 @@ Déployer les fichiers sur un hébergement HTTPS, puis ouvrir l'adresse sur le t
 
 Le texte saisi reste dans la page : il n'est ni envoyé ni enregistré et disparaît à la validation ou au rechargement.
 
-Chaque réponse est choisie au hasard parmi quatre messages, avec son propre GIF. Les GIF sont inclus dans l'application et restent disponibles hors ligne. Si l'appareil demande une réduction des animations, une image fixe est affichée à leur place.
+Chaque réponse est choisie au hasard parmi douze messages, chacun avec son propre GIF. Les GIF sont chargés depuis GIPHY et nécessitent donc une connexion internet. Si l'appareil demande une réduction des animations, une image fixe en ligne est affichée à leur place.
 
 Les GIF proviennent du [compte officiel NASA sur GIPHY](https://giphy.com/nasa/react-like-a-nasa-astronaut), avec un lien vers la source de chaque GIF dans l'application. Les [conditions d'utilisation des médias de la NASA](https://www.nasa.gov/nasa-brand-center/images-and-media/) s'appliquent, notamment pour tout usage commercial ou suggérant un soutien de la NASA.
