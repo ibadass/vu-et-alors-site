@@ -1,4 +1,4 @@
-const CACHE_NAME = "vu-et-alors-v5";
+const CACHE_NAME = "vu-et-alors-v6";
 const APP_FILES = [
   "./", "./index.html", "./style.css", "./app.js", "./manifest.webmanifest",
   "./icon.svg", "./icon-192.png", "./icon-512.png",
@@ -10,7 +10,9 @@ const APP_FILES = [
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(APP_FILES)).then(() => self.skipWaiting())
+    caches.open(CACHE_NAME)
+      .then((cache) => cache.addAll(APP_FILES.map((file) => new Request(file, { cache: "reload" }))))
+      .then(() => self.skipWaiting())
   );
 });
 
