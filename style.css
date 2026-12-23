@@ -206,11 +206,20 @@ dialog picture { display: block; }
   display: block;
   width: 100%;
   max-width: 300px;
-  height: 150px;
-  margin: 0 auto 22px;
+  height: auto;
+  aspect-ratio: 356 / 200;
+  margin: 0 auto 8px;
   border-radius: 12px;
   object-fit: contain;
-  background: #f9f4e9;
+  background: #000;
+}
+
+.motion-note { display: none; margin: 8px 0; color: #72716e; font-size: 11px; }
+.gif-credit { margin: 0 0 18px; font-size: 11px; }
+.gif-credit a { color: #72716e; }
+
+@media (prefers-reduced-motion: reduce) {
+  .motion-note { display: block; }
 }
 
 dialog h2 { margin-bottom: 12px; font-size: 38px; }

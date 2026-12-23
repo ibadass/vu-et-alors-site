@@ -74,9 +74,11 @@
     <dialog id="response-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
       <div class="dialog-content">
         <picture>
-          <source media="(prefers-reduced-motion: reduce)" srcset="./icon.svg">
-          <img id="dialog-gif" src="./gifs/vu.gif" alt="" width="360" height="180">
+          <source id="dialog-still" media="(prefers-reduced-motion: reduce)" srcset="./gifs/nasa-shrug.png">
+          <img id="dialog-gif" src="./gifs/nasa-shrug.gif" alt="" width="356" height="200">
         </picture>
+        <p class="motion-note">Animation désactivée par les réglages de ton appareil.</p>
+        <p class="gif-credit"><a id="gif-credit" href="https://giphy.com/gifs/nasa-nasareactions-jpPZo8ScZenZ7yQK3v" target="_blank" rel="noopener noreferrer">GIF : NASA via GIPHY</a></p>
         <p class="eyebrow">MESSAGE REÇU. ENFIN, PRESQUE.</p>
         <h2 id="dialog-title"><span id="dialog-title-start">Vu.</span> <em id="dialog-title-end">On s’en fiche.</em></h2>
         <p id="dialog-description">C’est noté. Et ça ne change absolument rien.</p>

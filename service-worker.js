@@ -1,8 +1,11 @@
-const CACHE_NAME = "vu-et-alors-v4";
+const CACHE_NAME = "vu-et-alors-v5";
 const APP_FILES = [
   "./", "./index.html", "./style.css", "./app.js", "./manifest.webmanifest",
   "./icon.svg", "./icon-192.png", "./icon-512.png",
-  "./gifs/vu.gif", "./gifs/cafe.gif", "./gifs/courrier.gif", "./gifs/detente.gif",
+  "./gifs/nasa-shrug.gif", "./gifs/nasa-shrug.png",
+  "./gifs/nasa-think.gif", "./gifs/nasa-think.png",
+  "./gifs/nasa-facepalm.gif", "./gifs/nasa-facepalm.png",
+  "./gifs/nasa-dab.gif", "./gifs/nasa-dab.png",
 ];
 
 self.addEventListener("install", (event) => {
