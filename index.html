@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f9f4e9">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="description" content="Un petit espace pour déposer les grands et les petits tracas.">
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="icon" href="./icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="./icon-192.png">
+    <link rel="stylesheet" href="./style.css">
+    <script src="./app.js" defer></script>
+    <title>Vu, et alors ?</title>
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <a class="brand" href="./" aria-label="Vu, et alors ? Accueil">
+          <span class="brand-icon" aria-hidden="true">✳</span>
+          <span>vu, et alors<span class="brand-dot">.</span></span>
+        </a>
+        <span class="header-note">LE BUREAU DES TRACAS</span>
+      </header>
+
+      <main>
+        <section class="intro" aria-labelledby="page-title">
+          <div class="intro-copy">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> L'ESPACE POUR SOUFFLER</p>
+            <h1 id="page-title">Un problème ?<br><em>On t’écoute.</em><br>Enfin, presque.</h1>
+            <p class="intro-text">Les petits tracas, les grandes contrariétés : raconte-nous tout. On a une réponse pour tout.</p>
+          </div>
+          <div class="illustration" aria-hidden="true">
+            <span class="spark spark-one">✳</span>
+            <span class="spark spark-two">✦</span>
+            <svg viewBox="0 0 220 220" role="presentation">
+              <circle cx="110" cy="110" r="95" fill="#ffb78f"/>
+              <path d="M37 121c7-46 37-77 82-78 35-1 59 17 70 48" fill="none" stroke="#f5916c" stroke-width="2" stroke-linecap="round"/>
+              <path d="M67 104c6-4 13-4 19 0m47 0c6-4 13-4 19 0" fill="none" stroke="#292c36" stroke-width="5" stroke-linecap="round"/>
+              <path d="M91 141c12 5 25 5 37 0" fill="none" stroke="#292c36" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="66" cy="127" r="9" fill="#f6977f" opacity=".8"/>
+              <circle cx="154" cy="127" r="9" fill="#f6977f" opacity=".8"/>
+            </svg>
+            <span class="illustration-label">À ton écoute*<br><small>*ou presque</small></span>
+          </div>
+        </section>
+
+        <section class="form-card" aria-labelledby="form-title">
+          <div class="card-heading">
+            <div>
+              <p class="card-number">01 / À TOI DE JOUER</p>
+              <h2 id="form-title">Vide ton sac.</h2>
+            </div>
+            <span class="card-star" aria-hidden="true">✳</span>
+          </div>
+          <form id="problem-form">
+            <label for="problem">Qu’est-ce qui te tracasse ?</label>
+            <textarea id="problem" name="problem" rows="5" maxlength="2000" required autocomplete="off" placeholder="Vas-y, on fait semblant de prendre des notes..."></textarea>
+            <p class="field-error" id="problem-error" role="alert" hidden>Un petit quelque chose à raconter, peut-être ?</p>
+            <div class="form-bottom">
+              <p><span aria-hidden="true">✳</span> Rien n’est envoyé ni enregistré.</p>
+              <button class="submit-button" type="submit">Valider <span aria-hidden="true">↗</span></button>
+            </div>
+          </form>
+        </section>
+      </main>
+
+      <footer>
+        <span>FAIT AVEC UN DÉTACHEMENT CERTAIN.</span>
+        <span>PRENDS SOIN DE TOI <span aria-hidden="true">✳</span></span>
+      </footer>
+    </div>
+
+    <dialog id="response-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-description">
+      <div class="dialog-content">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="./icon.svg">
+          <img id="dialog-gif" src="./gifs/vu.gif" alt="" width="360" height="180">
+        </picture>
+        <p class="eyebrow">MESSAGE REÇU. ENFIN, PRESQUE.</p>
+        <h2 id="dialog-title"><span id="dialog-title-start">Vu.</span> <em id="dialog-title-end">On s’en fiche.</em></h2>
+        <p id="dialog-description">C’est noté. Et ça ne change absolument rien.</p>
+        <button id="close-dialog" type="button">Ça fait du bien quand même <span aria-hidden="true">↗</span></button>
+      </div>
+    </dialog>
+  </body>
+</html>

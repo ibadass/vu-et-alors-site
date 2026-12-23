@@ -1,0 +1,28 @@
+{
+  "name": "Vu, et alors ?",
+  "short_name": "Vu, et alors",
+  "description": "Un petit espace pour déposer les grands et les petits tracas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f9f4e9",
+  "theme_color": "#f9f4e9",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
